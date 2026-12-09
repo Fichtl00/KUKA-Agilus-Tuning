@@ -12,4 +12,5 @@ Modifications:
   mesh paths made relative.
 - robots/*/meshes/: copied unchanged.
 - robots/*/usd/: converted from the URDF with the Isaac Sim 6.2 URDF importer; joint drive
-  gains and joint friction added.
+  gains and joint friction added; the former white visual material of the moving
+  links changed to KUKA orange (payloads/materials.usda).

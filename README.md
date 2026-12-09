@@ -103,6 +103,21 @@ robots/<modell>/
   runs/*.json, summary.md     Messläufe (joint_drive_eval.py)
 ```
 
+## Farbe
+Die bewegten Glieder (link_1–link_5) sind im USD-Asset **KUKA-Orange**; Base und Flansch bleiben
+schwarz bzw. dunkelgrau, die roten Akzente an link_2/link_4 bleiben unverändert. Geändert ist
+nur das gemeinsame Material der vorher weißen Teile in `usd/<modell>/payloads/materials.usda`.
+Die URDF-Meshes (`meshes/`) sind unverändert und bleiben weiß.
+
+- Quelle: KUKA-Spezifikation KR AGILUS sixx (Spez KR AGILUS sixx V12, 26.03.2015), „Standard
+  colors: Base (stationary) and covers on link arm: black (RAL 9011); moving parts: KUKA orange
+  2567“. Das ist die 1. Generation. Für die 2. Generation ist die Farbe laut Hersteller wählbar
+  (Standard weiß).
+- Farbwert: Für „KUKA orange 2567“ liegt kein RGB-Wert vor. Verwendet ist das Web-Orange von
+  kuka.com, sRGB `#FF5800` (linear 1.0 / 0.0976 / 0.0) — eine Näherung (OFFEN).
+- Die schwarzen Abdeckungen am Arm sind im Mesh nicht als eigene Teile getrennt und daher
+  ebenfalls orange.
+
 ## OFFEN
 - Achsgeschwindigkeiten aus einem offiziellen Datenblatt bzw. der Betriebsanleitung (BA KR
   AGILUS-2, Abschnitt 4.5.2), insbesondere ob sie mit Nennlast gelten. Abweichung A6: 433 vs.

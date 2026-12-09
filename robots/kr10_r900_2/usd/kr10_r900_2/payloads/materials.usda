@@ -138,7 +138,7 @@ def Scope "Materials"
 
     def Material "Material_0"
     {
-        color3f inputs:diffuseColor = (0.7966676, 0.79666764, 0.7966675)
+        color3f inputs:diffuseColor = (1.0, 0.097587, 0.0)  # KUKA orange (approx. sRGB #FF5800), was white
         float inputs:metallic = 0
         float inputs:opacity = 1
         float inputs:roughness = 0.5
