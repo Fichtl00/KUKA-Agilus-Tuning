@@ -18,7 +18,7 @@ Stolperfallen.
 ## Quellen
 | Was | Quelle |
 |---|---|
-| Kinematik, Massen, Trägheiten, Grenzen | [kroshu/kuka_robot_descriptions](https://github.com/kroshu/kuka_robot_descriptions) (KUKA), `kuka_agilus_support`; Stand `master` vom 06.10.2026 (`d2fa437`). Die verwendeten Makros sind identisch mit dem Spiegel `kuka-ros/kuka_robot_descriptions` Commit `5ddbc41`, aus dem sie geholt wurden (Apache-2.0, `robots/LICENSE.kuka_robot_descriptions`), Makros `kr10_r900_2_macro.xacro` / `kr10_r1100_2_macro.xacro`. Die Trägheiten sind keine Platzhalter. |
+| Kinematik, Massen, Trägheiten, Grenzen | [kuka-ros/kuka_robot_descriptions](https://github.com/kuka-ros/kuka_robot_descriptions) (KUKA) Commit `5ddbc41`, `kuka_agilus_support`. Nachfolger des archivierten [kroshu/kuka_robot_descriptions](https://github.com/kroshu/kuka_robot_descriptions); die beiden Makros sind dort (`master`, `d2fa437`) identisch (Apache-2.0, `robots/LICENSE.kuka_robot_descriptions`), Makros `kr10_r900_2_macro.xacro` / `kr10_r1100_2_macro.xacro`. Die Trägheiten sind keine Platzhalter. |
 | Nenn-/Maximallast, Lastdiagramm, Achsbereiche | KUKA-Datenblätter KR 10 R900-2 (0000-290-002) und KR 10 R1100-2 (0000-290-003), V10.1, 06.05.2019 |
 | Achsgeschwindigkeiten 300/225/330/360/360/438 °/s | KUKA-Herstellerangabe zur KR AGILUS 2. Generation. Dort steht **nicht** „mit Nenntraglast“; die URDF hat bei A6 433 °/s. |
 
@@ -118,6 +118,6 @@ robots/<modell>/
 ## Lizenz
 Eigene Inhalte (Auslegung, Konfigurationen, Szenen, Auswertungen, Doku): Apache License 2.0, siehe
 `LICENSE`. URDF, Meshes und daraus erzeugte USD-Assets stammen aus
-[kroshu/kuka_robot_descriptions](https://github.com/kroshu/kuka_robot_descriptions)
-(Copyright KUKA Hungaria Kft., Apache-2.0, `robots/LICENSE.kuka_robot_descriptions`) und wurden
+[kuka-ros/kuka_robot_descriptions](https://github.com/kuka-ros/kuka_robot_descriptions)
+(vormals `kroshu`; Copyright KUKA Hungaria Kft., Apache-2.0, `robots/LICENSE.kuka_robot_descriptions`) und wurden
 verändert, siehe `NOTICE`.

@@ -2,7 +2,8 @@ KUKA-Agilus-Tuning
 Copyright 2026 Fabian Fichtl
 
 This repository contains material derived from kuka_robot_descriptions
-(https://github.com/kroshu/kuka_robot_descriptions), Copyright 2025 KUKA Hungaria Kft.,
+(https://github.com/kuka-ros/kuka_robot_descriptions, successor of the archived
+https://github.com/kroshu/kuka_robot_descriptions), Copyright 2025 KUKA Hungaria Kft.,
 licensed under the Apache License, Version 2.0 (robots/LICENSE.kuka_robot_descriptions).
 
 Modifications:
