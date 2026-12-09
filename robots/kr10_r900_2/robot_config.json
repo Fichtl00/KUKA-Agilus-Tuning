@@ -1,0 +1,66 @@
+{
+ "name": "kr10_r900_2",
+ "urdf": "kr10_r900_2.urdf",
+ "flange_link": "flange",
+ "rated_velocity_deg_s": [
+  300,
+  225,
+  330,
+  360,
+  360,
+  438
+ ],
+ "rated_velocity_source": "KUKA manufacturer specification, KR AGILUS 2nd generation (not stated 'with rated payload'; URDF A6 = 433)",
+ "payload": [
+  {
+   "mass": 5.0,
+   "lz": 0.311,
+   "lxy": 0.0,
+   "box_edge": 0.1,
+   "note": "rated 5 kg, payload diagram Lxy=0 (read from graphic)",
+   "rated": true
+  },
+  {
+   "mass": 5.0,
+   "lz": 0.257,
+   "lxy": 0.203,
+   "box_edge": 0.1,
+   "note": "rated 5 kg, payload diagram corner (read from graphic)",
+   "rated": true
+  },
+  {
+   "mass": 10.0,
+   "lz": 0.111,
+   "lxy": 0.0,
+   "box_edge": 0.1,
+   "note": "10 kg, Lxy=0 (read from graphic)",
+   "rated": false
+  },
+  {
+   "mass": 10.0,
+   "lz": 0.086,
+   "lxy": 0.101,
+   "box_edge": 0.1,
+   "note": "10 kg corner (read from graphic)",
+   "rated": false
+  }
+ ],
+ "payload_source": "KUKA datasheet KR10_R900_2 0000-290-00x / V10.1 / 06.05.2019, payload diagram; box_edge 0.1 m is an assumption",
+ "gains": {
+  "fn_hz": 30,
+  "kp_floor": 500,
+  "main_axes": 3
+ },
+ "friction": "iiwa7_scaled",
+ "criterion": {
+  "velocity_limit_factor": [
+   1.1,
+   1.1,
+   1.1,
+   1.1,
+   1.1,
+   1.25
+  ]
+ },
+ "physics_hz": 240
+}

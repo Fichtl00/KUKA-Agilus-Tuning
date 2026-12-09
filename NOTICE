@@ -1,0 +1,14 @@
+KUKA-Agilus-Tuning
+Copyright 2026 Fabian Fichtl
+
+This repository contains material derived from kuka_robot_descriptions
+(https://github.com/kroshu/kuka_robot_descriptions), Copyright 2025 KUKA Hungaria Kft.,
+licensed under the Apache License, Version 2.0 (robots/LICENSE.kuka_robot_descriptions).
+
+Modifications:
+- robots/*/*.urdf: flattened from the xacro macros kr10_r900_2_macro.xacro and
+  kr10_r1100_2_macro.xacro (package kuka_agilus_support); ros2_control tags removed,
+  mesh paths made relative.
+- robots/*/meshes/: copied unchanged.
+- robots/*/usd/: converted from the URDF with the Isaac Sim 6.2 URDF importer; joint drive
+  gains and joint friction added.

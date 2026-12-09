@@ -1,0 +1,496 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "kr10_r900_2"
+    doc = """Generated from Composed Stage of root layer /home/fabian/Documents/KUKA-Agilus-Tuning/robots/kr10_r900_2/usd/kr10_r900_2/.asset-transformer-xkmhoxfc/payloads/base.usd
+"""
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./robot.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "kr10_r900_2" (
+    prepend apiSchemas = ["GeomModelAPI"]
+    assetInfo = {
+        string name = "kr10_r900_2"
+    }
+    kind = "component"
+)
+{
+    float3[] extentsHint = [(-0.38291794, -0.1393953, 0), (0.99000007, 0.1300293, 0.490229), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (-0.38291788, -0.1393953, 0), (0.99000007, 0.1300293, 0.490229)]
+
+    def Scope "Materials"
+    {
+    }
+
+    def Scope "Geometry"
+    {
+        def Xform "world"
+        {
+            def Xform "base_link"
+            {
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Xform "base_link"
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "tn__Mesh1006_lC" (
+                        displayName = "Mesh1.006"
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/tn__Mesh1006_lC>
+                        uiHints = {
+                            string displayName = "Mesh1.006"
+                        }
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "tn__Mesh2002_lC" (
+                        displayName = "Mesh2.002"
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/tn__Mesh2002_lC>
+                        uiHints = {
+                            string displayName = "Mesh2.002"
+                        }
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "Mesh3" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/Mesh3>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "Mesh4" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/Mesh4>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "Mesh5" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/Mesh5>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "Mesh6" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/Mesh6>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "Mesh7" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/Mesh7>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "Mesh8" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/Mesh8>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "Mesh9" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/Mesh9>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "Mesh10" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/Mesh10>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "Mesh11" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/Mesh11>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "Mesh12" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/Mesh12>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Xform "link_1"
+                {
+                    quatf xformOp:orient = (6.123234e-17, 1, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0.20800000000000002)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "link_1" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/link_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0, 1, 0, 0)
+                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                        double3 xformOp:translate = (0, -2.547265342e-17, 0.208)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "link_2"
+                    {
+                        quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0.025, -0.0907, -0.192)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "link_2"
+                        {
+                            quatf xformOp:orient = (0.5, 0.5, 0.5, 0.5)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (-0.4, -0.024999999999999977, -0.09069999999999996)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                            def Xform "tn__Mesh1003_lC" (
+                                displayName = "Mesh1.003"
+                                instanceable = true
+                                prepend references = @./instances.usda@</Instances/tn__Mesh1003_lC>
+                                uiHints = {
+                                    string displayName = "Mesh1.003"
+                                }
+                            )
+                            {
+                                quatd xformOp:orient = (1, 0, 0, 0)
+                                double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+
+                            def Xform "Mesh2" (
+                                instanceable = true
+                                prepend references = @./instances.usda@</Instances/Mesh2>
+                            )
+                            {
+                                quatd xformOp:orient = (1, 0, 0, 0)
+                                double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+                        }
+
+                        def Xform "link_3"
+                        {
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0.455, 0, -0.004200000000000001)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                            def Xform "link_3" (
+                                instanceable = true
+                                prepend references = @./instances.usda@</Instances/link_3>
+                            )
+                            {
+                                quatd xformOp:orient = (0.7071067691, 0.7071067691, 0, 0)
+                                double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                                double3 xformOp:translate = (-0.025, 0.855, -0.0865)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+
+                            def Xform "link_4"
+                            {
+                                quatf xformOp:orient = (-0.5, -0.5, 0.5, 0.5)
+                                float3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0.196, -0.025, -0.08650000000000001)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                def Xform "link_4"
+                                {
+                                    quatf xformOp:orient = (0.70710677, 6.49467e-17, 0.70710677, -6.49467e-17)
+                                    float3 xformOp:scale = (1, 1, 1)
+                                    double3 xformOp:translate = (-0.8800000000000001, 3.806918983854133e-17, 0.22099999999999997)
+                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                    def Xform "tn__Mesh1004_lC" (
+                                        displayName = "Mesh1.004"
+                                        instanceable = true
+                                        prepend references = @./instances.usda@</Instances/tn__Mesh1004_lC>
+                                        uiHints = {
+                                            string displayName = "Mesh1.004"
+                                        }
+                                    )
+                                    {
+                                        quatd xformOp:orient = (1, 0, 0, 0)
+                                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                                        double3 xformOp:translate = (0, 0, 0)
+                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                    }
+
+                                    def Xform "tn__Mesh2001_lC" (
+                                        displayName = "Mesh2.001"
+                                        instanceable = true
+                                        prepend references = @./instances.usda@</Instances/tn__Mesh2001_lC>
+                                        uiHints = {
+                                            string displayName = "Mesh2.001"
+                                        }
+                                    )
+                                    {
+                                        quatd xformOp:orient = (1, 0, 0, 0)
+                                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                                        double3 xformOp:translate = (0, 0, 0)
+                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                    }
+                                }
+
+                                def Xform "link_5"
+                                {
+                                    quatf xformOp:orient = (0.5, -0.5, 0.5, 0.5)
+                                    float3 xformOp:scale = (1, 1, 1)
+                                    double3 xformOp:translate = (0, 0.0505, -0.224)
+                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                    def Xform "link_5" (
+                                        instanceable = true
+                                        prepend references = @./instances.usda@</Instances/link_5>
+                                    )
+                                    {
+                                        quatd xformOp:orient = (0.7071067691, 0.7071067691, 0, 0)
+                                        double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                                        double3 xformOp:translate = (-0.445, 0.88, -0.0505)
+                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                    }
+
+                                    def Xform "link_6"
+                                    {
+                                        quatf xformOp:orient = (-0.5, -0.5, 0.5, 0.5)
+                                        float3 xformOp:scale = (1, 1, 1)
+                                        double3 xformOp:translate = (0.0615, 0, -0.0505)
+                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                        def Xform "link_6" (
+                                            instanceable = true
+                                            prepend references = @./instances.usda@</Instances/link_6>
+                                        )
+                                        {
+                                            quatd xformOp:orient = (0.7071067691, 0, 0.7071067691, 0)
+                                            double3 xformOp:scale = (0.001000000047, 0.001000000047, 0.001000000047)
+                                            double3 xformOp:translate = (-0.88, -1.941931457e-17, 0.5065)
+                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                        }
+
+                                        def Xform "link_6_1" (
+                                            displayName = "link_6"
+                                            instanceable = true
+                                            prepend references = @./instances.usda@</Instances/link_6_1>
+                                            uiHints = {
+                                                string displayName = "link_6"
+                                            }
+                                        )
+                                        {
+                                            quatd xformOp:orient = (0.7071067691, 0, 0.7071067691, 0)
+                                            double3 xformOp:scale = (1, 1, 1)
+                                            double3 xformOp:translate = (-0.88, -1.941931457e-17, 0.5065)
+                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                        }
+
+                                        def Xform "flange"
+                                        {
+                                            quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                                            float3 xformOp:scale = (1, 1, 1)
+                                            double3 xformOp:translate = (0, 0, -0.0285)
+                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                        }
+
+                                        def Xform "tool0"
+                                        {
+                                            quatf xformOp:orient = (6.123234e-17, 6.123234e-17, 1, 6.123234e-17)
+                                            float3 xformOp:scale = (1, 1, 1)
+                                            double3 xformOp:translate = (0, 0, -0.0285)
+                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                        }
+                                    }
+
+                                    def Xform "link_5_1" (
+                                        displayName = "link_5"
+                                        instanceable = true
+                                        prepend references = @./instances.usda@</Instances/link_5_1>
+                                        uiHints = {
+                                            string displayName = "link_5"
+                                        }
+                                    )
+                                    {
+                                        quatd xformOp:orient = (0.7071067691, 0.7071067691, 0, 0)
+                                        double3 xformOp:scale = (1, 1, 1)
+                                        double3 xformOp:translate = (-0.445, 0.88, -0.0505)
+                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                    }
+                                }
+
+                                def Xform "link_4_1" (
+                                    displayName = "link_4"
+                                    instanceable = true
+                                    prepend references = @./instances.usda@</Instances/link_4_1>
+                                    uiHints = {
+                                        string displayName = "link_4"
+                                    }
+                                )
+                                {
+                                    quatd xformOp:orient = (0.7071067691, 0, 0.7071067691, 0)
+                                    double3 xformOp:scale = (1, 1, 1)
+                                    double3 xformOp:translate = (-0.88, 3.806918984e-17, 0.221)
+                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                }
+                            }
+
+                            def Xform "link_3_1" (
+                                displayName = "link_3"
+                                instanceable = true
+                                prepend references = @./instances.usda@</Instances/link_3_1>
+                                uiHints = {
+                                    string displayName = "link_3"
+                                }
+                            )
+                            {
+                                quatd xformOp:orient = (0.7071067691, 0.7071067691, 0, 0)
+                                double3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (-0.025, 0.855, -0.0865)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+                        }
+
+                        def Xform "link_2_1" (
+                            displayName = "link_2"
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/link_2_1>
+                            uiHints = {
+                                string displayName = "link_2"
+                            }
+                        )
+                        {
+                            quatd xformOp:orient = (0.5, 0.5, 0.5, 0.5)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (-0.4, -0.025, -0.0907)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    def Xform "link_1_1" (
+                        displayName = "link_1"
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/link_1_1>
+                        uiHints = {
+                            string displayName = "link_1"
+                        }
+                    )
+                    {
+                        quatd xformOp:orient = (0, 1, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, -2.547265342e-17, 0.208)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Xform "base_link_1" (
+                    displayName = "base_link"
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/base_link_1>
+                    uiHints = {
+                        string displayName = "base_link"
+                    }
+                )
+                {
+                    quatd xformOp:orient = (1, 0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "base"
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+            }
+        }
+    }
+
+    def Scope "Physics"
+    {
+    }
+
+    def Scope "VisualMaterials"
+    {
+    }
+}
+

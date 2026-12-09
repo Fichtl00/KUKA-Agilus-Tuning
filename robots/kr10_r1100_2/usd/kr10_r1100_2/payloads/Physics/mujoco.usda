@@ -1,0 +1,112 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "kr10_r1100_2"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "kr10_r1100_2"
+{
+    over "Physics"
+    {
+        over "joint_1" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "joint_2" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "joint_3" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "joint_4" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "joint_5" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "joint_6" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        def MjcActuator "joint_1_actuator"
+        {
+            uniform double mjc:forceRange:max = 288.3599853515625
+            uniform double mjc:forceRange:min = -288.3599853515625
+            custom rel mjc:target
+            append rel mjc:target = </kr10_r1100_2/Physics/joint_1>
+        }
+
+        def MjcActuator "joint_2_actuator"
+        {
+            uniform double mjc:forceRange:max = 311.9966125488281
+            uniform double mjc:forceRange:min = -311.9966125488281
+            custom rel mjc:target
+            append rel mjc:target = </kr10_r1100_2/Physics/joint_2>
+        }
+
+        def MjcActuator "joint_3_actuator"
+        {
+            uniform double mjc:forceRange:max = 119.75897979736328
+            uniform double mjc:forceRange:min = -119.75897979736328
+            custom rel mjc:target
+            append rel mjc:target = </kr10_r1100_2/Physics/joint_3>
+        }
+
+        def MjcActuator "joint_4_actuator"
+        {
+            uniform double mjc:forceRange:max = 46.08027648925781
+            uniform double mjc:forceRange:min = -46.08027648925781
+            custom rel mjc:target
+            append rel mjc:target = </kr10_r1100_2/Physics/joint_4>
+        }
+
+        def MjcActuator "joint_5_actuator"
+        {
+            uniform double mjc:forceRange:max = 41.613521575927734
+            uniform double mjc:forceRange:min = -41.613521575927734
+            custom rel mjc:target
+            append rel mjc:target = </kr10_r1100_2/Physics/joint_5>
+        }
+
+        def MjcActuator "joint_6_actuator"
+        {
+            uniform double mjc:forceRange:max = 28.038610458374023
+            uniform double mjc:forceRange:min = -28.038610458374023
+            custom rel mjc:target
+            append rel mjc:target = </kr10_r1100_2/Physics/joint_6>
+        }
+    }
+}
+

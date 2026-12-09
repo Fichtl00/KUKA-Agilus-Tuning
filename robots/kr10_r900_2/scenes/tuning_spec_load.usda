@@ -1,0 +1,136 @@
+#usda 1.0
+(
+    customLayerData = {
+        string robotune = "kr10_r900_2 spec limits, design design.json, payload case 0: {'mass': 5.0, 'lz': 0.311, 'lxy': 0.0, 'box_edge': 0.1, 'note': 'rated 5 kg, payload diagram Lxy=0 (read from graphic)', 'rated': True}"
+    }
+    defaultPrim = "kr10_r900_2"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "kr10_r900_2" (
+    prepend references = @../usd/kr10_r900_2/kr10_r900_2.usda@
+    variants = {
+        string Physics = "physx"
+    }
+)
+{
+    over "Physics"
+    {
+        over "joint_1" (
+            prepend apiSchemas = ["PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 80.5103
+            float drive:angular:physics:maxForce = 447
+            float drive:angular:physics:stiffness = 4713.6
+            float newton:velocityLimit = 330
+            float physxJoint:maxJointVelocity = 330
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 1.807
+            custom float physxJointAxis:angular:staticFrictionEffort = 1.807
+            custom float physxJointAxis:angular:viscousFrictionCoefficient = 0
+        }
+
+        over "joint_2" (
+            prepend apiSchemas = ["PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 74.4706
+            float drive:angular:physics:maxForce = 485
+            float drive:angular:physics:stiffness = 4289.8
+            float newton:velocityLimit = 247.5
+            float physxJoint:maxJointVelocity = 247.5
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 1.429
+            custom float physxJointAxis:angular:staticFrictionEffort = 1.429
+            custom float physxJointAxis:angular:viscousFrictionCoefficient = 0
+        }
+
+        over "joint_3" (
+            prepend apiSchemas = ["PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 14.0224
+            float drive:angular:physics:maxForce = 200
+            float drive:angular:physics:stiffness = 584.2
+            float newton:velocityLimit = 363
+            float physxJoint:maxJointVelocity = 363
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 1.408
+            custom float physxJointAxis:angular:staticFrictionEffort = 1.408
+            custom float physxJointAxis:angular:viscousFrictionCoefficient = 0
+        }
+
+        over "joint_4" (
+            prepend apiSchemas = ["PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 5.3991
+            float drive:angular:physics:maxForce = 50.640396
+            float drive:angular:physics:stiffness = 500
+            float newton:velocityLimit = 396
+            float physxJoint:maxJointVelocity = 396
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.46
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.46
+            custom float physxJointAxis:angular:viscousFrictionCoefficient = 0
+        }
+
+        over "joint_5" (
+            prepend apiSchemas = ["PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 5.3453
+            float drive:angular:physics:maxForce = 49
+            float drive:angular:physics:stiffness = 500
+            float newton:velocityLimit = 396
+            float physxJoint:maxJointVelocity = 396
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 1.04
+            custom float physxJointAxis:angular:staticFrictionEffort = 1.04
+            custom float physxJointAxis:angular:viscousFrictionCoefficient = 0
+        }
+
+        over "joint_6" (
+            prepend apiSchemas = ["PhysxJointAxisAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 2.7374
+            float drive:angular:physics:maxForce = 28.03861
+            float drive:angular:physics:stiffness = 500
+            float newton:velocityLimit = 547.5
+            float physxJoint:maxJointVelocity = 547.5
+            custom float physxJointAxis:angular:dynamicFrictionEffort = 0.701
+            custom float physxJointAxis:angular:staticFrictionEffort = 0.701
+            custom float physxJointAxis:angular:viscousFrictionCoefficient = 0
+        }
+    }
+
+    def Cube "Payload" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsCollisionAPI", "PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 5
+        double size = 0.1
+        quatd xformOp:orient = (0.7071067811865476, -6.494670421766199e-17, -0.7071067811865475, 2.1648901405887323e-17)
+        double3 xformOp:translate = (1.301, -6.910591607711869e-18, 0.42500000000000004)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        def PhysicsFixedJoint "FixedJoint"
+        {
+            rel physics:body0 = </kr10_r900_2/Geometry/world/base_link/link_1/link_2/link_3/link_4/link_5/link_6>
+            rel physics:body1 = </kr10_r900_2/Payload>
+            point3f physics:localPos0 = (4.1576758e-17, -1.2325952e-32, -0.3395)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+    }
+}
+
+def PhysicsScene "PhysicsScene" (
+    prepend apiSchemas = ["PhysxSceneAPI"]
+)
+{
+    vector3f physics:gravityDirection = (0, 0, -1)
+    float physics:gravityMagnitude = 9.81
+    uint physxScene:timeStepsPerSecond = 240
+}
+
